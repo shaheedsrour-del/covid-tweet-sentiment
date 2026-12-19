@@ -2,5 +2,4 @@ venv/
 __pycache__/
 .ipynb_checkpoints/
 bert_checkpoints/
-saved_models.zip
 saved_models/bert_sentiment_model/
